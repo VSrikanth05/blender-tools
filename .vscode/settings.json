@@ -1,0 +1,5 @@
+{
+  "files.exclude": { "**/*.blend1": true, "**/__pycache__": true },
+  "search.exclude": { "**/*.exr": true, "**/*.blend": true, "**/*.hdr": true },
+  "files.watcherExclude": { "**/*.exr": true, "**/*.blend": true }
+}

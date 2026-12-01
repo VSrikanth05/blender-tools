@@ -1,0 +1,21 @@
+# Blender files
+*.blend
+*.blend1
+*.blend2
+
+# Images / HDRIs / renders
+*.exr
+*.hdr
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Caches and junk
+__pycache__/
+*.pyc
+cache/
+.venv/
+Thumbs.db
+desktop.ini
